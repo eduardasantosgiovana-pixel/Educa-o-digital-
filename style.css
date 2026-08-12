@@ -1,0 +1,129 @@
+/* Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f9fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho / Hero */
+.hero {
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    color: #ffffff;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Conteúdo Principal */
+.content {
+    padding: 40px 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.intro h2 {
+    color: #0077b6;
+    margin-bottom: 15px;
+}
+
+/* Grid de Cards */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border-top: 4px solid #00b4d8;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 2.5rem;
+    color: #0077b6;
+    margin-bottom: 10px;
+}
+
+/* Seção do Botão CTA */
+.cta-section {
+    background-color: #e0f2fe;
+    border-radius: 12px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.cta-section h2 {
+    color: #03045e;
+    margin-bottom: 10px;
+}
+
+.cta-section p {
+    margin-bottom: 25px;
+    color: #475569;
+}
+
+/* Estilo do Botão do YouTube */
+.btn-youtube {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #ff0000;
+    color: #ffffff;
+    padding: 14px 28px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    box-shadow: 0 4px 10px rgba(255, 0, 0, 0.3);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-youtube:hover {
+    background-color: #cc0000;
+    transform: scale(1.03);
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #03045e;
+    color: #ffffff;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
